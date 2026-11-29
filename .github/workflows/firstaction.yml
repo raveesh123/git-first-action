@@ -8,3 +8,11 @@ jobs:
         run: echo "Hello World!"
       - name: Print goodbye
         run: echo "Done - bye!"
+      - name: Running Multi commands
+        run: |
+             echo First
+             echo Second
+      - name: Mutli command 2 test with indendation
+        run: |
+            echo Third
+            echo Fourth
