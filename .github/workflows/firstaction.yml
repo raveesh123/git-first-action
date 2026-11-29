@@ -19,9 +19,9 @@ jobs:
     runs-on: unbuntu-latest
     steps:
       - name: Hi greeting
-        run: echo"Hi Raveesh"
+        run: echo Hi Raveesh
       - name: Print Bye Raveesh 
-        run: echo "Bye Raveesh"
+        run: echo Bye Raveesh
   # This workflow contains a single job called "build"
   build-job-2:
     # The type of runner that the job will run on
