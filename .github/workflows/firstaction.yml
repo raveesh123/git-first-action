@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Print greeting
-        run: echo "Hello World!"
+        run: echo "Hello There!"
       - name: Print goodbye
         run: echo "Done - bye!"
       - name: Running Multi commands
